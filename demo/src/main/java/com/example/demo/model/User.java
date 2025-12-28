@@ -11,7 +11,7 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 
 @Entity
 @Table(name = "app_user")
-public class User {
+public class User { // user
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
