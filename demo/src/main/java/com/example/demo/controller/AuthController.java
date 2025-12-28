@@ -21,7 +21,7 @@ public class AuthController {
 
     @PostMapping("/login") //login funct
     public ResponseEntity<?> login(@RequestBody User loginData) {
-        BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
+        BCryptPasswordEncoder encoder = new BCryptPasswordEncoder(); // dodat by cript
         Optional<User> user = userRepository.findByUsername(loginData.getUsername());
 
 
@@ -38,7 +38,7 @@ public class AuthController {
         if (userRepository.findByUsername(newUser.getUsername()).isPresent()) {
             return ResponseEntity.status(HttpStatus.CONFLICT).body("Username is taken");
         }
-        BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
+        BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();  //dodat by cript za sifrovanje
         String hashedPassword = encoder.encode(newUser.getPassword());
         newUser.setPassword(hashedPassword);
 
