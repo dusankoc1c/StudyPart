@@ -19,7 +19,7 @@ public class AuthController {
     @Autowired
     private UserRepository userRepository;
 
-    @PostMapping("/login")
+    @PostMapping("/login") //login funct
     public ResponseEntity<?> login(@RequestBody User loginData) {
         BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
         Optional<User> user = userRepository.findByUsername(loginData.getUsername());
