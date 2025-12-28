@@ -5,7 +5,7 @@ import com.example.demo.model.Lekcija;
 import java.time.LocalDate;
 import java.util.List;
 
-public class ExamDTO {
+public class ExamDTO {  //exam dto
     public String naziv;
     public int brojLekcija;
     public LocalDate examDate;
