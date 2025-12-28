@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 @Entity
-public class Note {
+public class Note { // note public
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
