@@ -10,7 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/notes")
-public class NoteController {
+public class NoteController { // note controler
     @Autowired
     private NoteRepository noteRepository;
 
