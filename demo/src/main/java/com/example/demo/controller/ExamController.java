@@ -17,7 +17,7 @@ import java.util.List;
 @CrossOrigin(origins = "http://localhost:5500")
 @RestController
 @RequestMapping("/api/exams")
-public class ExamController {
+public class ExamController {   // exam controll
     @Autowired
     private ExamRepository examRepository;
 
