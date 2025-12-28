@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Entity
-public class Exam {
+public class Exam {  //exam pc
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
 
